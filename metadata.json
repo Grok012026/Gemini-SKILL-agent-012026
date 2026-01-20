@@ -1,0 +1,7 @@
+{
+  "name": "Advanced Multi-Agent Orchestrator & Note Keeper",
+  "description": "A high-performance AI workstation for multi-model agent orchestration, automated document processing, and intelligent markdown note management with artistic themes.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
